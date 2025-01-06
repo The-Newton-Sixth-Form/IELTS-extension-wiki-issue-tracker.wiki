@@ -9,7 +9,7 @@
 ![image](https://github.com/user-attachments/assets/fcd2e3ae-4a04-47c9-ad45-2d933f0a9b81)
 
 # Using the extension
-> If the email that is signed into your browser is not the same as your Newton email, please read the FAQ below. If you are not sure what is the previous sentence about, please read the FAQ below. 
+> If the email that is signed into your browser is not the same as your Newton email, please read the [FAQ](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/FAQ-and-Troubleshooting). If you are not sure what is the previous sentence about, please read the [FAQ](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/FAQ-and-Troubleshooting). 
 1. Click on the IELTS test link provided to you. 
 2. Ensure that the IELTS extension is turned on. 
 > 1. Click on the small puzzle button.<br>
@@ -22,5 +22,3 @@
 <img width="681" alt="Pasted_Image_6_1_2568_BE__17_30" src="https://github.com/user-attachments/assets/a48149d4-44af-4cd8-9dbc-2775700feea8" />
 
 4. Do your best in your mock test!
-
-# FAQ

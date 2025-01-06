@@ -1,5 +1,5 @@
-Welcome to the IELTS-extension wiki!
+# Welcome to the IELTS-extension wiki!
 
-Quick Start Guide
+[Quick Start Guide](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/Quick-Start-Guide)
 
-Log Issues
+[Log Issues](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/Log-Issues)

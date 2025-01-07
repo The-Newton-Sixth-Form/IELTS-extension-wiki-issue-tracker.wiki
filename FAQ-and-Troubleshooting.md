@@ -1,5 +1,5 @@
 1. I didn't download the extension to a Chrome browser signed with my Newton account. 
-> Solution: Please follow the instruction of I clicked the link and it said You need permission as shown below. 
+> Solution: Please follow the instruction of 2. I clicked the link and it said You need permission as shown below. 
 ***
 
 2. I clicked the link and it said You need permission as shown below.  

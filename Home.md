@@ -4,5 +4,5 @@
 
 [FAQ and Troubleshooting](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/FAQ-and-Troubleshooting)
 
-[How to Log Issues](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/Log-Issues)
+[Log Issues (bugs)](https://github.com/The-Newton-Sixth-Form/IELTS-extension-wiki-issue-tracker/wiki/Log-Issues)
 
